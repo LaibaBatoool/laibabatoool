@@ -33,8 +33,7 @@ Name: Laiba Batool
 Role: Full Stack AI Developer | Software Engineer | AI/ML Enthusiast
 Education: BS Computer & Information Sciences, PIEAS (2023-27)
 Focus: MERN Stack, Applied AI (RAG, LLM Agents), Automation
-Leadership:
-  - Captain, AWS Student Builder Group @ PIEAS
+Leadership: Captain, AWS Student Builder Group @ PIEAS
 ```
 
 I'm a Computer Science undergraduate building real, working systems at the intersection of **full-stack web development** and **applied AI** — from RAG-based intelligence tools to role-based access control systems. I learn by shipping: every project on this profile was built end-to-end, tested, and pushed with intent, not left half-finished.
