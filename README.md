@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,12,18&text=Laiba%20Batool&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20AI%20Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20CS%20Undergrad&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/LaibaBatoool">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+%2B+AI-Powered+Systems;MERN+Stack+%7C+RAG+Pipelines+%7C+Automation;6th+Semester+CS+Student+%40+PIEAS;Open+to+Internship+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+%2B+AI-Powered+Systems;MERN+Stack+%7C+RAG+Pipelines+%7C+Automation;Final+Year+CS+Student+%40+PIEAS" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -34,13 +34,7 @@ Role: Full Stack AI Developer | Software Engineer | AI/ML Enthusiast
 Education: BS Computer & Information Sciences, PIEAS (2023-27)
 Focus: MERN Stack, Applied AI (RAG, LLM Agents), Automation
 Leadership:
-  - Web Dev Co-Lead @ GDGOC PIEAS
   - Captain, AWS Student Builder Group @ PIEAS
-Open_to:
-  - Software Engineering Internships
-  - Full Stack / Frontend Internships
-  - AI & Automation Internships
-  - Open Source Collaboration
 ```
 
 I'm a Computer Science undergraduate building real, working systems at the intersection of **full-stack web development** and **applied AI** — from RAG-based intelligence tools to role-based access control systems. I learn by shipping: every project on this profile was built end-to-end, tested, and pushed with intent, not left half-finished.
